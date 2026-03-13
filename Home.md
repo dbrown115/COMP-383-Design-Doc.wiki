@@ -17,6 +17,9 @@ We’re going to have multiple closely related bacteria genomes. We will check t
 2. Test how they compare to the 95% threshold
 3. See if this is consistent from one genus to another.
 
+### **Proposed Solution** 
+
+
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-cc22dcf4-7fff-7de9-3f85-7219b263385b"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Milestones (2 pts)</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
 Week | Day | Notable Dates | Dj | Alina | Adam
 -- | -- | -- | -- | -- | --
