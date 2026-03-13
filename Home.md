@@ -14,6 +14,6 @@ We’re going to have multiple closely related bacteria genomes. We will check t
 
 ### **Goals** 
 
-Test these different ANI tools to assess and how they compare to each other
-Test how they compare to the 95% threshold
-See if this is consistent from one genus to another.
+1. Test these different ANI tools to assess and how they compare to each other
+2. Test how they compare to the 95% threshold
+3. See if this is consistent from one genus to another.
