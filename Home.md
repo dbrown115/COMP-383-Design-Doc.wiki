@@ -1,4 +1,3 @@
-Welcome to the COMP-383-Design-Doc wiki!
 
 ### **Overview**
 Many microorganisms, such as bacteria or fungi, have a very similar morphology and may display similar characteristics which can make it hard to differentiate between the two species. However, with tools such as  Average Nucleotide Identity (ANI), it has been made possible to compare the similarity of different genomes at the nucleotide level. ANI works by comparing two homologous sections of the genomes that one is comparing and then it calculates the percentage of matching nucleotides to the total nucleotides. Thus, a higher ANI score means that the genomes of the two species being compared are more similar. In general an ANI score of >95% indicates that the genomes being compared are genomes of the same species while a score of < 90% indicates that there are two different species. 
@@ -17,3 +16,23 @@ We’re going to have multiple closely related bacteria genomes. We will check t
 1. Test these different ANI tools to assess and how they compare to each other
 2. Test how they compare to the 95% threshold
 3. See if this is consistent from one genus to another.
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-cc22dcf4-7fff-7de9-3f85-7219b263385b"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Milestones (2 pts)</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+Week | Day | Notable Dates | Dj | Alina | Adam
+-- | -- | -- | -- | -- | --
+Week 1 | March 11th |   | Milestones + goals + context + pp Implementation  Plan | Milestones + design doc overview + pp Introduction |  
+Week 1 | March 13th |   |   | Figure out how to load everything into github, make progress on ppt |  
+Week 2 | March 18th | Presentation + Design Doc Due | Presentation; Test 3 test species that Putonti offered on ANIb | presentation | presentation
+Week 2 | March 20th |   |   |   |  
+Week 3 | March 25th |   |   |   |  
+Week 3 | March 27 |   |   |   |  
+Week 4 | April 1 |   |   |   |  
+Week 4 | Easter | Easter | Easter | Easter | Easter
+Week 5 | April 8th |   |   |   |  
+Week 5 | April 10th |   |   |   |  
+Week 6 | April 15th |   |   |   |  
+Week 6 | April 17th |   |   |   |  
+Week 7 | April 22nd |   |   |   |  
+Week 7 | April 24th |   |   |   |  
+
+</div></b>
