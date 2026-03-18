@@ -131,22 +131,22 @@ By comparing ANI values across methods and taxa, we will determine whether diffe
 
 ***
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-cc22dcf4-7fff-7de9-3f85-7219b263385b"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Milestones</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-484f0d89-7fff-91bf-ce72-5f12e2ff406f"><div dir="ltr" style="margin-left:0pt;" align="left">
 Week | Day | Notable Dates | Dj | Alina | Adam
 -- | -- | -- | -- | -- | --
-Week 1 | March 11th |   | Milestones + goals + context + pp Implementation  Plan | Milestones + design doc overview + pp Introduction | Milestones + proposed solution + ppt introduction + ppt milestones
-Week 1 | March 13th |   |   | Figure out how to load everything into github, make progress on ppt |  Export design doc to github, progress ppt
-Week 2 | March 18th | Presentation + Design Doc Due | Presentation; Test 3 test species that Putonti offered on ANIb | presentation | presentation
-Week 2 | March 20th |  | By 3/20 test 3 test species that Putonti offered on FastANI and skani  | By 3/20 test 3 test species that Putonti offered on FastANI and skani  |  By 3/20 test 3 test species that Putonti offered on FastANI and skani
-Week 3 | March 25th |   |   |   |  
-Week 3 | March 27 |   |   |   |  
-Week 4 | April 1 |   |   |   |  
+Week 1 | March 11th |   | Milestones + goals + context + ppt Implementation  Plan | Milestones + design doc overview + ppt Introduction | Milestones + proposed solution + ppt introduction + ppt milestones
+Week 1 | March 13th |   | Exported design doc to github, make progress on ppt | Figure out how to load everything into github, make progress on ppt | Export design doc to github, progress ppt
+Week 2 | March 18th | Presentation + Design Doc Due | Presentation; | Presentation, | Presentation,
+Week 2 | March 20th |   | Test genomes in mycobacterium  with OrthoANIb | Test genomes in mycobacterium with ANIb(pyANI) and ANIm | Test genomes in mycobaterium with FastANI and skani
+Week 3 | March 25th | Ib | Test genomes in Streptomyces with OrthoANIb | Test genomes in Streptomyces with ANIb(pyANI) and ANIm | Test genomes in Streptomyces with FastANI and skani
+Week 3 | March 27 |   | Test genomes in Streptococcus with OrthoANIb | Test genomes in Streptococcus with ANIb(pyANI) and ANIm | Test genomes in Streptococcus with FastANI and skani
+Week 4 | April 1 |   | Test genomes in mycobacterium with MASH | Test genomes in  mycobacterium with sourmash | Test genomes in mycobacterium with Dashing 2
 Week 4 | Easter | Easter | Easter | Easter | Easter
-Week 5 | April 8th |   |   |   |  
-Week 5 | April 10th |   |   |   |  
-Week 6 | April 15th |   |   |   |  
-Week 6 | April 17th |   |   |   |  
-Week 7 | April 22nd |   |   |   |  
-Week 7 | April 24th |   |   |   |  
+Week 5 | April 8th |   | Test genomes in Streptomyces with MASH | Test genomes in  Streptomyces with sourmash | Test genomes in Streptomyces with Dashing 2
+Week 5 | April 10th |   | Test genomes in Streptococcus with MASH | Test genomes in streptococcus with sourmash | Test genomes in Streptococcus with Dashing 2
+Week 6 | April 15th |   | Compare results within mycobacterium | Compare results within streptomyces | Compare results within Streptococcus
+Week 6 | April 17th |   | Generate heat maps and graphs for results | Generate heat maps and graphs for results | Generate heat maps and graphs for results
+Week 7 | April 22nd |   | Work and finalize final presentation | Work and finalize final presentation | Work and finalize presentation
+Week 7 | April 24th |   | Finish | Finish project | Finish project
 
 </div></b>
