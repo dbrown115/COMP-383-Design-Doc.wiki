@@ -84,6 +84,7 @@ Each tool will output an ANI similarity value representing the percentage of nuc
 Output Data
 
 Results from each ANI tool will be stored in separate output directories.
+
 Example output structure:
 results/
 pyani/
