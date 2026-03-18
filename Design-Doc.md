@@ -28,6 +28,67 @@ We’re going to have multiple closely related bacteria genomes. We will check t
 
 ### **Proposed Solution** 
 
+The pipeline will require genome assemblies in FASTA format (.fna). These genome assemblies will be downloaded from the NCBI RefSeq database. Multiple genomes will be collected from each genus so that pairwise comparisons can be performed both within species and between species.
+The genomes will be organized into directories based on genus to simplify downstream analysis.
+Example dataset structure:
+data/
+mycobacterium/
+genome1.fna
+genome2.fna
+streptomyces/
+genome1.fna
+genome2.fna
+streptococcus/
+genome1.fna
+genome2.fna
+Each genome file will serve as input to the ANI tools used in the analysis.
+ANI Tools Used
+The pipeline will evaluate several ANI tools mentioned in the course materials and relevant literature. These tools represent different computational approaches for estimating genome similarity.
+pyANI (ANIb / ANIm): pyANI is a software package used to calculate ANI using multiple alignment methods. ANIb fragments genomes into ~1020 bp segments and aligns them with BLAST, while ANIm performs whole-genome alignment using the MUMmer alignment program. Since ANIb is typically implemented through pyANI, both ANIb and ANIm will be run using the pyANI framework.
+OrthoANIu / OrthoANIb: These methods calculate ANI by identifying orthologous genes between genomes and comparing aligned sequences.
+FastANI: FastANI uses k-mer based mapping to rapidly identify homologous genomic regions and estimate ANI between genomes.
+skani: skani is a newer ANI estimation tool that uses sparse k-mer comparisons to quickly estimate genome similarity across large datasets.
+Using multiple ANI tools allows us to compare different computational approaches and assess their consistency.
+Pipeline Workflow
+The pipeline will follow a structured workflow consisting of several stages:
+Download genome assemblies from NCBI RefSeq
+Organize genomes by genus
+Generate all pairwise genome comparisons
+Run ANI tools (pyANI, FastANI, skani, OrthoANI)
+Collect ANI output values
+Combine results into summary tables
+Compare ANI values across tools and evaluate classifications
+Each genome will be compared against every other genome within the dataset, producing a complete set of pairwise genome comparisons.
+Running the ANI Tools
+Each genome pair will be processed using all ANI methods in order to directly compare their outputs.
+Example commands:
+pyANI (ANIb / ANIm)
+pyani -i genomes/ -o pyani_output/ -m ANIb
+FastANI
+fastANI -q genome1.fna -r genome2.fna -o fastani_results.txt
+skani
+skani dist genome1.fna genome2.fna
+Each tool will output an ANI similarity value representing the percentage of nucleotide similarity between two genomes.
+Output Data
+Results from each ANI tool will be stored in separate output directories.
+Example output structure:
+results/
+pyani/
+fastani/
+skani/
+orthoani/
+All ANI similarity values will then be compiled into a single summary table that allows direct comparison across tools.
+Example output table:
+Genome 1 | Genome 2 | ANIb | ANIm | FastANI | skani | OrthoANI
+Genome A | Genome B | 96.2 | 95.9 | 96.0 | 95.8 | 96.1
+Genome A | Genome C | 91.3 | 90.8 | 91.0 | 90.6 | 91.1
+Comparative Analysis
+After all ANI values are collected, the results will be analyzed to evaluate the consistency of ANI measurements across tools.
+The analysis will focus on the following questions:
+Do different ANI tools produce similar similarity values for the same genome pairs?
+Do different tools classify genome pairs differently relative to the 95% ANI species threshold?
+Does the consistency of ANI tools vary between the three genera analyzed (Mycobacterium, Streptomyces, and Streptococcus)?
+By comparing ANI values across methods and taxa, we will determine whether different ANI algorithms produce consistent species classifications or whether discrepancies occur between tools.
 
 ***
 
@@ -38,10 +99,10 @@ We’re going to have multiple closely related bacteria genomes. We will check t
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-cc22dcf4-7fff-7de9-3f85-7219b263385b"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Milestones</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
 Week | Day | Notable Dates | Dj | Alina | Adam
 -- | -- | -- | -- | -- | --
-Week 1 | March 11th |   | Milestones + goals + context + pp Implementation  Plan | Milestones + design doc overview + pp Introduction |  
-Week 1 | March 13th |   |   | Figure out how to load everything into github, make progress on ppt |  
+Week 1 | March 11th |   | Milestones + goals + context + pp Implementation  Plan | Milestones + design doc overview + pp Introduction | Milestones + proposed solution + ppt introduction + ppt milestones
+Week 1 | March 13th |   |   | Figure out how to load everything into github, make progress on ppt |  Export design doc to github, progress ppt
 Week 2 | March 18th | Presentation + Design Doc Due | Presentation; Test 3 test species that Putonti offered on ANIb | presentation | presentation
-Week 2 | March 20th |   |   |   |  
+Week 2 | March 20th |  | By 3/20 test 3 test species that Putonti offered on FastANI and skani  | By 3/20 test 3 test species that Putonti offered on FastANI and skani  |  By 3/20 test 3 test species that Putonti offered on FastANI and skani
 Week 3 | March 25th |   |   |   |  
 Week 3 | March 27 |   |   |   |  
 Week 4 | April 1 |   |   |   |  
