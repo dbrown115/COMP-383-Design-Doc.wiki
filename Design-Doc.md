@@ -95,8 +95,11 @@ orthoani/
 All ANI similarity values will then be compiled into a single summary table that allows direct comparison across tools.
 
 Example output table:
+
 Genome 1 | Genome 2 | ANIb | ANIm | FastANI | skani | OrthoANI
+
 Genome A | Genome B | 96.2 | 95.9 | 96.0 | 95.8 | 96.1
+
 Genome A | Genome C | 91.3 | 90.8 | 91.0 | 90.6 | 91.1
 
 Comparative Analysis
