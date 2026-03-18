@@ -72,8 +72,10 @@ Example commands:
 
 pyANI (ANIb / ANIm)
 pyani -i genomes/ -o pyani_output/ -m ANIb
+
 FastANI
 fastANI -q genome1.fna -r genome2.fna -o fastani_results.txt
+
 skani
 skani dist genome1.fna genome2.fna
 
