@@ -29,6 +29,7 @@ We’re going to have multiple closely related bacteria genomes. We will check t
 ### **Proposed Solution** 
 
 The pipeline will require genome assemblies in FASTA format (.fna). These genome assemblies will be downloaded from the NCBI RefSeq database. Multiple genomes will be collected from each genus so that pairwise comparisons can be performed both within species and between species.
+
 The genomes will be organized into directories based on genus to simplify downstream analysis.
 Example dataset structure:
 data/
@@ -42,14 +43,18 @@ streptococcus/
 genome1.fna
 genome2.fna
 Each genome file will serve as input to the ANI tools used in the analysis.
+
 ANI Tools Used
+
 The pipeline will evaluate several ANI tools mentioned in the course materials and relevant literature. These tools represent different computational approaches for estimating genome similarity.
 pyANI (ANIb / ANIm): pyANI is a software package used to calculate ANI using multiple alignment methods. ANIb fragments genomes into ~1020 bp segments and aligns them with BLAST, while ANIm performs whole-genome alignment using the MUMmer alignment program. Since ANIb is typically implemented through pyANI, both ANIb and ANIm will be run using the pyANI framework.
 OrthoANIu / OrthoANIb: These methods calculate ANI by identifying orthologous genes between genomes and comparing aligned sequences.
 FastANI: FastANI uses k-mer based mapping to rapidly identify homologous genomic regions and estimate ANI between genomes.
 skani: skani is a newer ANI estimation tool that uses sparse k-mer comparisons to quickly estimate genome similarity across large datasets.
 Using multiple ANI tools allows us to compare different computational approaches and assess their consistency.
+
 Pipeline Workflow
+
 The pipeline will follow a structured workflow consisting of several stages:
 Download genome assemblies from NCBI RefSeq
 Organize genomes by genus
@@ -60,16 +65,22 @@ Combine results into summary tables
 Compare ANI values across tools and evaluate classifications
 Each genome will be compared against every other genome within the dataset, producing a complete set of pairwise genome comparisons.
 Running the ANI Tools
+
 Each genome pair will be processed using all ANI methods in order to directly compare their outputs.
+
 Example commands:
+
 pyANI (ANIb / ANIm)
 pyani -i genomes/ -o pyani_output/ -m ANIb
 FastANI
 fastANI -q genome1.fna -r genome2.fna -o fastani_results.txt
 skani
 skani dist genome1.fna genome2.fna
+
 Each tool will output an ANI similarity value representing the percentage of nucleotide similarity between two genomes.
+
 Output Data
+
 Results from each ANI tool will be stored in separate output directories.
 Example output structure:
 results/
@@ -77,12 +88,16 @@ pyani/
 fastani/
 skani/
 orthoani/
+
 All ANI similarity values will then be compiled into a single summary table that allows direct comparison across tools.
+
 Example output table:
 Genome 1 | Genome 2 | ANIb | ANIm | FastANI | skani | OrthoANI
 Genome A | Genome B | 96.2 | 95.9 | 96.0 | 95.8 | 96.1
 Genome A | Genome C | 91.3 | 90.8 | 91.0 | 90.6 | 91.1
+
 Comparative Analysis
+
 After all ANI values are collected, the results will be analyzed to evaluate the consistency of ANI measurements across tools.
 The analysis will focus on the following questions:
 Do different ANI tools produce similar similarity values for the same genome pairs?
