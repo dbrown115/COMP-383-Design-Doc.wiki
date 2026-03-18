@@ -47,10 +47,15 @@ Each genome file will serve as input to the ANI tools used in the analysis.
 ANI Tools Used
 
 The pipeline will evaluate several ANI tools mentioned in the course materials and relevant literature. These tools represent different computational approaches for estimating genome similarity.
+
 pyANI (ANIb / ANIm): pyANI is a software package used to calculate ANI using multiple alignment methods. ANIb fragments genomes into ~1020 bp segments and aligns them with BLAST, while ANIm performs whole-genome alignment using the MUMmer alignment program. Since ANIb is typically implemented through pyANI, both ANIb and ANIm will be run using the pyANI framework.
+
 OrthoANIu / OrthoANIb: These methods calculate ANI by identifying orthologous genes between genomes and comparing aligned sequences.
+
 FastANI: FastANI uses k-mer based mapping to rapidly identify homologous genomic regions and estimate ANI between genomes.
+
 skani: skani is a newer ANI estimation tool that uses sparse k-mer comparisons to quickly estimate genome similarity across large datasets.
+
 Using multiple ANI tools allows us to compare different computational approaches and assess their consistency.
 
 Pipeline Workflow
