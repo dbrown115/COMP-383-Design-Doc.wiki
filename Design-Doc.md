@@ -56,14 +56,23 @@ Using multiple ANI tools allows us to compare different computational approaches
 Pipeline Workflow
 
 The pipeline will follow a structured workflow consisting of several stages:
+
 Download genome assemblies from NCBI RefSeq
+
 Organize genomes by genus
+
 Generate all pairwise genome comparisons
+
 Run ANI tools (pyANI, FastANI, skani, OrthoANI)
+
 Collect ANI output values
+
 Combine results into summary tables
+
 Compare ANI values across tools and evaluate classifications
+
 Each genome will be compared against every other genome within the dataset, producing a complete set of pairwise genome comparisons.
+
 Running the ANI Tools
 
 Each genome pair will be processed using all ANI methods in order to directly compare their outputs.
